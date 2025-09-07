@@ -1,0 +1,14 @@
+help:
+	@cat ${MAKEFILE_LIST}
+
+init_repo:
+	./dev-scripts/init_repo.sh
+
+lint:
+	./dev-scripts/lint.sh
+
+test:
+	./dev-scripts/test.sh
+
+build:
+	./dev-scripts/build.sh

@@ -1,0 +1,19 @@
+{
+  "name": "pytest-dependency-picker-dev",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.vscode-github-actions",
+        "ms-python.python",
+        "ms-python.debugpy",
+        "charliermarsh.ruff"
+      ]
+    }
+  },
+  "workspaceFolder": "/workspaces/pytest-dependency-picker",
+  "postCreateCommand": ".devcontainer/postCreateCommand.sh"
+}
